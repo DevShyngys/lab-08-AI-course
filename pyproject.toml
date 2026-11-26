@@ -1,0 +1,10 @@
+[project]
+name = "shoplearn"
+version = "0.1.0"
+description = "The Lab 07 shop learner as a program that saves and resumes its training"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.2.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
